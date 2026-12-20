@@ -13,7 +13,7 @@ const isConfigured = (value, placeholders = []) => {
 export const env = {
   port: parsePort(process.env.PORT, 5000),
   nodeEnv: process.env.NODE_ENV || 'development',
-  clientUrl: process.env.CLIENT_URL || 'http://localhost:5173',
+  clientUrl: (process.env.CLIENT_URL || 'http://localhost:5173').replace(/\/+$/, ''),
   isProduction: process.env.NODE_ENV === 'production',
 
   // Database
