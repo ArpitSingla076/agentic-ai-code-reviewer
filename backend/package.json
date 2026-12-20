@@ -1,0 +1,29 @@
+{
+  "name": "agentic-ai-code-reviewer-backend",
+  "version": "0.1.0",
+  "description": "Backend API for Agentic AI Code Reviewer — AI-powered GitHub Pull Request analysis platform",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@octokit/rest": "^22.0.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "eslint": "^10.17.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "zod": "^4.6.7"
+  }
+}
